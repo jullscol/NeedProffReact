@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="40" viewBox="0 0 300 40" aria-labelledby="title desc" role="img">
+  <title id="title">Professional Services Logo</title>
+  <desc id="desc">Blue curved mark with the words Professional Services</desc>
+  <!-- mark -->
+  <g transform="translate(0,2)">
+    <path d="M20 20a12 12 0 1 1 12 12" fill="none" stroke="#1478C8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M38 20c0-9.9-8.1-18-18-18" fill="none" stroke="#1478C8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <!-- text -->
+  <g transform="translate(70,8)">
+    <text x="0" y="12" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#111">PROFESSIONAL</text>
+    <text x="0" y="30" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1478C8">SERVICES</text>
+    <text x="120" y="30" font-family="Arial, Helvetica, sans-serif" font-size="6" fill="#666">ADD YOUR TAGLINE HERE</text>
+  </g>
+</svg>
